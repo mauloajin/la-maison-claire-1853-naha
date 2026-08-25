@@ -22,6 +22,9 @@ export const metadata = {
     title: `${fullName}｜那覇・久米`,
     description: "フランスの技法と沖縄の食材を重ねた、那覇・久米のフレンチレストラン。",
   },
+  verification: {
+    google: "ayHXvvh7MAYyEd0yabm5xYrI98qeN_1bfcLkvUPkbrM",
+  },
   robots: { index: true, follow: true },
 };
 
