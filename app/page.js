@@ -61,11 +61,11 @@ export default function Home() {
       </header>
 
       <main id="top">
-        <section className="hero">
+        <section className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="ラ・メゾン・クレール１８５３の店舗写真" width="1179" height="1443" fetchPriority="high" />
           <div className="hero-orbit" aria-hidden="true"><i /><i /><i /></div>
           <div className="hero-copy">
             <p className="eyebrow">FRENCH CUISINE · KUME, NAHA</p>
-            <h1><span>ラ・メゾン・</span><span>クレール</span><b>１８５３</b></h1>
+            <h1><small>琉球フレンチ</small>ラ・メゾン・<br/>クレール1853<small>LA MAISON CLAIRE 1853</small></h1>
             <p className="hero-en">La Maison Claire 1853</p>
             <p className="hero-lead">フランスの技法と、<br />琉球の恵みが出会う食卓。</p>
             <div className="hero-actions"><a className="button primary" href={reserveUrl} target="_blank" rel="noreferrer">席を予約する <Arrow /></a><a className="button ghost" href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></div>
@@ -79,7 +79,7 @@ export default function Home() {
           <div className="section-title"><p className="eyebrow">PHILOSOPHY</p><h2>フランスらしく、<br />琉球らしく。</h2></div>
           <div className="concept-copy"><p>那覇市久米の「ラ・メゾン・クレール１８５３」は、フランス料理の伝統を基礎に、沖縄で育まれた食材と食文化を現代の一皿へ映すレストランです。</p><p>島野菜や近海の魚介、黒糖、泡盛。土地の恵みをフランスの技法で組み立て、香りと温度が最もよい瞬間に、一皿ずつ食卓へ届けます。</p></div>
           <div className="concept-marks"><article><i>I</i><h3>French technique</h3><p>伝統的なフランス料理を土台にした、端正なコース構成。</p></article><article><i>II</i><h3>Okinawan ingredients</h3><p>島野菜や近海魚介など、沖縄の食材を取り入れた料理。</p></article><article><i>III</i><h3>The right moment</h3><p>香り、温度、食感が重なる瞬間を見極めて提供します。</p></article></div>
-        </section>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="ラ・メゾン・クレール１８５３の料理・店内写真" width="1179" height="1337" loading="lazy" /><figcaption>ラ・メゾン・クレール１８５３</figcaption></figure>
 
         <section className="manifesto" aria-label="料理の考え方"><p>France</p><span>×</span><p>Ryukyu</p><small>Two cultures, composed on one plate.</small></section>
 
