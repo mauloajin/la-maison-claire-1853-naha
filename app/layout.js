@@ -1,9 +1,10 @@
+import "./google-name.css";
 import "./globals.css";
 
 const siteUrl = "https://la-maison-claire-1853-naha.vercel.app";
 const fullName = "ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン";
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: `${fullName}｜久米の琉球フレンチ`,
   description:
@@ -35,3 +36,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン", openGraph:{...originalMetadata.openGraph,title:"ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン"},twitter:{...originalMetadata.twitter,title:"ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン"}};

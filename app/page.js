@@ -1,6 +1,6 @@
 const siteUrl = "https://la-maison-claire-1853-naha.vercel.app";
 const fullName = "ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン";
-const shortName = "ラ・メゾン・クレール１８５３";
+const shortName = "ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン";
 const englishName = "La Maison Claire 1853";
 const phone = "098-963-6565";
 const address = "〒900-0033 沖縄県那覇市久米２丁目１５−１７";
@@ -32,7 +32,7 @@ const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": `${siteUrl}/#restaurant`,
-  name: fullName,
+  name: "ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン",
   alternateName: [shortName, "ラ メゾン クレール 1853", englishName],
   url: siteUrl,
   description: "那覇市久米でフランス料理の技法と沖縄の食材を重ねたコースを提供するフレンチレストラン。",
@@ -56,7 +56,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label={`${shortName} トップ`}><span>La Maison</span><small>CLAIRE · 1853</small></a>
+        <a className="brand google-store-brand" href="#top" aria-label={`${shortName} トップ`}>{"ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン"}</a>
         <nav aria-label="メインナビゲーション"><a href="#concept">特徴</a><a href="#menu">コース</a><a href="#information">店舗情報</a><a href="#english">English</a><a className="nav-cta" href={reserveUrl} target="_blank" rel="noreferrer">予約 <Arrow /></a></nav>
       </header>
 
@@ -65,7 +65,7 @@ export default function Home() {
           <div className="hero-orbit" aria-hidden="true"><i /><i /><i /></div>
           <div className="hero-copy">
             <p className="eyebrow">FRENCH CUISINE · KUME, NAHA</p>
-            <h1><small>琉球フレンチ</small>ラ・メゾン・<br/>クレール1853<small>LA MAISON CLAIRE 1853</small></h1>
+            <h1 className="google-store-title">{"ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン"}</h1>
             <p className="hero-en">La Maison Claire 1853</p>
             <p className="hero-lead">フランスの技法と、<br />琉球の恵みが出会う食卓。</p>
             <div className="hero-actions"><a className="button primary" href={reserveUrl} target="_blank" rel="noreferrer">席を予約する <Arrow /></a><a className="button ghost" href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></div>
@@ -79,7 +79,7 @@ export default function Home() {
           <div className="section-title"><p className="eyebrow">PHILOSOPHY</p><h2>フランスらしく、<br />琉球らしく。</h2></div>
           <div className="concept-copy"><p>那覇市久米の「ラ・メゾン・クレール１８５３」は、フランス料理の伝統を基礎に、沖縄で育まれた食材と食文化を現代の一皿へ映すレストランです。</p><p>島野菜や近海の魚介、黒糖、泡盛。土地の恵みをフランスの技法で組み立て、香りと温度が最もよい瞬間に、一皿ずつ食卓へ届けます。</p></div>
           <div className="concept-marks"><article><i>I</i><h3>French technique</h3><p>伝統的なフランス料理を土台にした、端正なコース構成。</p></article><article><i>II</i><h3>Okinawan ingredients</h3><p>島野菜や近海魚介など、沖縄の食材を取り入れた料理。</p></article><article><i>III</i><h3>The right moment</h3><p>香り、温度、食感が重なる瞬間を見極めて提供します。</p></article></div>
-        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="ラ・メゾン・クレール１８５３の料理・店内写真" width="1179" height="1337" loading="lazy" /><figcaption>ラ・メゾン・クレール１８５３</figcaption></figure>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="ラ・メゾン・クレール１８５３の料理・店内写真" width="1179" height="1337" loading="lazy" /><figcaption>{"ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン"}</figcaption></figure>
 
         <section className="manifesto" aria-label="料理の考え方"><p>France</p><span>×</span><p>Ryukyu</p><small>Two cultures, composed on one plate.</small></section>
 
@@ -105,7 +105,7 @@ export default function Home() {
         <section className="section info" id="information">
           <span className="section-no">04</span>
           <div className="section-title"><p className="eyebrow">INFORMATION</p><h2>店舗情報</h2><p className="info-name">{englishName}</p></div>
-          <dl className="info-list">
+          <dl className="info-list"><div className="google-store-name-row"><dt>店名</dt><dd>{"ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン"}</dd></div>
             <div><dt>正式店名</dt><dd>{fullName}</dd></div><div><dt>料理</dt><dd>フランス料理・琉球フレンチ</dd></div><div><dt>住所</dt><dd>{address}</dd></div><div><dt>電話</dt><dd><a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></dd></div><div><dt>営業時間</dt><dd>月〜土 18:00〜23:00<br /><small>料理ラストオーダー 21:00</small></dd></div><div><dt>定休日</dt><dd>日曜日</dd></div><div><dt>支払い</dt><dd>VISA / MasterCard / JCB / American Express / Diners Club</dd></div><div><dt>席・設備</dt><dd>26席 / 個室なし / 全面禁煙 / 専用駐車場なし<small>（近隣にコインパーキング）</small></dd></div><div><dt>サービス料</dt><dd>5％</dd></div>
           </dl>
         </section>
@@ -133,7 +133,7 @@ export default function Home() {
         <section className="closing"><p className="eyebrow">RESERVATIONS</p><h2>語らいの空間と、<br />歓びの食卓を。</h2><div><a className="button pale" href={reserveUrl} target="_blank" rel="noreferrer">オンライン予約 <Arrow /></a><a className="button outline" href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></div></section>
       </main>
 
-      <footer><div className="footer-brand"><strong>La Maison Claire</strong><span>1853 · NAHA, OKINAWA</span></div><address>{fullName}<br />{address}<br /><a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></address><div className="footer-links"><a href={reserveUrl} target="_blank" rel="noreferrer">予約</a><a href={mapUrl} target="_blank" rel="noreferrer">地図</a><a href={instagramUrl} target="_blank" rel="noreferrer">Instagram</a></div><p className="copyright">© La Maison Claire 1853</p></footer>
+      <footer><div className="footer-brand google-store-brand">{"ラ・メゾン・クレール１８５３｜那覇 フレンチレストラン"}</div><address>{fullName}<br />{address}<br /><a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></address><div className="footer-links"><a href={reserveUrl} target="_blank" rel="noreferrer">予約</a><a href={mapUrl} target="_blank" rel="noreferrer">地図</a><a href={instagramUrl} target="_blank" rel="noreferrer">Instagram</a></div><p className="copyright">© La Maison Claire 1853</p></footer>
     </>
   );
 }
